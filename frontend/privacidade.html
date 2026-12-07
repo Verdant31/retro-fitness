@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como os dados são usados | Retrospectiva Fit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+  .politica { max-width: 640px; margin: 0 auto; padding: 32px 24px 64px; }
+  .politica h1 { font: 900 var(--texto-gg)/1 var(--fonte-numero); margin: 0 0 24px; }
+  .politica h2 { font: 700 var(--texto-g)/1.1 var(--fonte-numero); margin: 36px 0 8px; }
+  .politica p, .politica li { max-width: 68ch; }
+</style>
+</head>
+<body>
+<main class="politica">
+  <p><a href="/">Voltar</a></p>
+  <h1>Como os dados são usados</h1>
+  <p>Última atualização: 4 de dezembro de 2026.</p>
+
+  <h2>Quem é o responsável</h2>
+  <p>A Retrospectiva Fit é um projeto independente, sem ligação com a Xiaomi nem com a Apple. O responsável pelos dados (controlador, pela LGPD) é João Pedro Soares Piovesan. Contato: <a href="mailto:contato@joaopiovesan.com.br">contato@joaopiovesan.com.br</a>.</p>
+
+  <h2>O que acessamos</h2>
+  <p>Quando você entra com a sua conta Xiaomi, recebemos um acesso ao serviço de saúde do Mi Fitness. Com ele lemos, só do ano de 2026:</p>
+  <ul>
+    <li>passos e distância por dia;</li>
+    <li>noites de sono e as fases do sono;</li>
+    <li>frequência cardíaca por dia (média, repouso, mínima e máxima);</li>
+    <li>treinos (tipo, horário, duração, distância e calorias);</li>
+    <li>minutos ativos e calorias por dia;</li>
+    <li>a sua meta de passos.</li>
+  </ul>
+  <p>Esses são dados de saúde, que a LGPD trata como dados sensíveis. Só os usamos com a sua autorização, dada na caixa de autorização antes de começar.</p>
+
+  <h2>Se você usar o app Saúde do iPhone</h2>
+  <p>Nesse caminho não há login. Você escolhe o arquivo que o app Saúde exporta, e ele é lido no seu próprio aparelho, pelo navegador: o arquivo não é enviado para lugar nenhum. Do arquivo, o site separa só os totais de 2026 de cada dia:</p>
+  <ul>
+    <li>passos e distância;</li>
+    <li>minutos dormindo e de sono profundo, e o horário em que cada noite começou;</li>
+    <li>frequência cardíaca em repouso e máxima;</li>
+    <li>minutos de exercício e calorias ativas;</li>
+    <li>treinos (tipo, horário, duração, distância e calorias).</li>
+  </ul>
+  <p>Só esses totais vão para o servidor, que monta as telas e devolve na mesma hora, sem guardar nada. O resto do arquivo (registros de outros anos, exames, medicamentos, rotas de GPS e qualquer outro dado) nunca sai do aparelho.</p>
+
+  <h2>Para que usamos</h2>
+  <p>Só para calcular os números da sua retrospectiva e mostrar as telas para você. Não usamos para anúncios, não vendemos e não compartilhamos com ninguém.</p>
+
+  <h2>Por quanto tempo guardamos</h2>
+  <p>Não guardamos. Com o Mi Fitness, os dados ficam só na memória do servidor enquanto a retrospectiva é montada, o que leva cerca de um minuto. Depois disso:</p>
+  <ul>
+    <li>os dados brutos são apagados assim que os números ficam prontos;</li>
+    <li>os números são entregues uma única vez para o seu navegador e apagados do servidor;</li>
+    <li>se você não voltar para buscar, eles são apagados em 10 minutos.</li>
+  </ul>
+  <p>Com o app Saúde do iPhone, os totais de cada dia ficam na memória do servidor só durante a conta, menos de um segundo, e os números voltam direto para o seu navegador.</p>
+  <p>Nos dois caminhos, nenhum dado de saúde vai para banco de dados, arquivo ou registro (log).</p>
+  <p>O servidor anota num arquivo só o horário e o resultado de cada tentativa: se deu certo ou qual foi o erro (por exemplo, "a Xiaomi não respondeu"). Isso serve para descobrir problemas no site, como a Xiaomi parar de responder. A anotação não tem o seu IP, a sua conta, o seu nome nem dado de saúde, então não dá para saber de quem é cada linha.</p>
+
+  <h2>O acesso à sua conta Xiaomi</h2>
+  <p>O login acontece na página da própria Xiaomi. Nós nunca vemos a sua senha. Quando você aprova, a Xiaomi nos entrega uma chave da sua conta. Nós trocamos essa chave na hora por um acesso que vale só para os dados de saúde e apagamos a chave original. O acesso de saúde também é descartado assim que os dados são lidos.</p>
+  <p>Se quiser, você pode encerrar as sessões ativas da sua conta nas configurações de segurança em <a href="https://account.xiaomi.com" rel="noopener noreferrer">account.xiaomi.com</a>.</p>
+
+  <h2>A verificação anti-robô</h2>
+  <p>Para barrar robôs que tentam ocupar o site, o login da Xiaomi e o envio do arquivo do iPhone passam pelo Turnstile, da Cloudflare. Ele confere sinais técnicos do navegador (não os seus dados de saúde) e quase sempre funciona sem você ver nada. A Cloudflare também é a empresa que entrega o site até você. Saiba mais na <a href="https://www.cloudflare.com/turnstile-privacy-policy/" rel="noopener noreferrer">política de privacidade do Turnstile</a>.</p>
+
+  <h2>Proteção contra abuso</h2>
+  <p>Para limitar tentativas, o servidor guarda na memória o endereço IP de quem pede uma retrospectiva, sem ligar esse endereço a nenhum dado de saúde. Cada endereço pode fazer até 5 logins da Xiaomi e 20 envios do iPhone a cada 10 minutos. O endereço é apagado em até 10 minutos, ou antes, se o servidor reiniciar.</p>
+
+  <h2>Seus direitos</h2>
+  <p>Pela LGPD, você pode pedir informações sobre o uso dos seus dados, revogar a autorização e pedir a exclusão. Como não guardamos nada depois de montar as telas, não há dado seu armazenado para corrigir ou apagar. Se tiver qualquer dúvida, fale com <a href="mailto:contato@joaopiovesan.com.br">contato@joaopiovesan.com.br</a>.</p>
+
+  <h2>A imagem que você compartilha</h2>
+  <p>A imagem para os Stories é gerada no seu próprio celular. Ela só sai dele se você decidir postar ou enviar.</p>
+
+  <p>Veja também os <a href="termos.html">Termos de uso</a>.</p>
+</main>
+</body>
+</html>

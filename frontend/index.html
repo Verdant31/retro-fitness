@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E0E0C">
+<title>Retrospectiva Fit 2026</title>
+<meta name="description" content="O seu ano de passos, treinos, sono e coração do Mi Fitness ou do app Saúde do iPhone, em telas para postar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<main id="tela-inicio" class="tela inicio" hidden>
+  <div class="inicio-motivo" id="inicio-motivo" data-motivo="pista"></div>
+  <div class="inicio-ano" aria-hidden="true">2026</div>
+  <section class="inicio-aviso" aria-labelledby="compat-titulo">
+    <p class="compat-titulo" id="compat-titulo">Compatível SOMENTE com:</p>
+    <ul class="compat-lista">
+      <li>
+        <svg class="compat-icone" viewBox="0 0 48 48" aria-hidden="true">
+          <defs><linearGradient id="g-mifit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB020"/><stop offset=".55" stop-color="#FF6A2B"/><stop offset="1" stop-color="#F23B5A"/></linearGradient></defs>
+          <rect width="48" height="48" rx="11" fill="#fff"/>
+          <circle cx="24" cy="24" r="12.5" fill="none" stroke="url(#g-mifit)" stroke-width="6"/>
+        </svg>
+        <span><strong>Mi Fitness</strong> da Xiaomi</span>
+      </li>
+      <li>
+        <svg class="compat-icone" viewBox="0 0 48 48" aria-hidden="true">
+          <rect width="48" height="48" rx="11" fill="#fff"/>
+          <path d="M34 11.5c-1.6-1.7-4.3-1.7-5.9 0L27 12.6l-1.1-1.1c-1.6-1.7-4.3-1.7-5.9 0-1.6 1.6-1.6 4.3 0 5.9l7 7.1 7-7.1c1.6-1.6 1.6-4.3 0-5.9z" fill="#FF3B5C"/>
+        </svg>
+        <span><strong>Saúde</strong> do iPhone</span>
+      </li>
+    </ul>
+  </section>
+  <h1 class="inicio-titulo">O seu ano em movimento, pronto para postar.</h1>
+  <p class="inicio-texto">Passos, treinos, sono e coração de 2026, em telas para os Stories.</p>
+
+  <h2 class="caminho-titulo">Com o Mi Fitness</h2>
+  <ol class="passos-lista">
+    <li>Você aceita o uso dos dados aqui embaixo.</li>
+    <li>Entra na sua conta Xiaomi, na página da própria Xiaomi.</li>
+    <li>Volta para esta aba e espera cerca de um minuto.</li>
+  </ol>
+
+  <label class="consentimento">
+    <input type="checkbox" id="aceite">
+    <span>Autorizo o acesso aos meus dados de saúde do Mi Fitness de 2026 só para montar esta retrospectiva. Nada é guardado: os dados são apagados assim que as telas ficam prontas. <a href="privacidade.html">Como os dados são usados</a>. Li e aceito os <a href="termos.html">Termos de uso</a>.</span>
+  </label>
+
+  <p id="inicio-erro" class="aviso" role="alert" hidden></p>
+
+  <div id="turnstile" class="turnstile"></div>
+  <p id="turnstile-status" class="robo-status" aria-live="polite" hidden></p>
+
+  <button id="botao-entrar" class="botao botao-principal" type="button">Entrar com a conta Xiaomi</button>
+  <h2 class="caminho-titulo">Com o app Saúde do iPhone</h2>
+  <p class="caminho-texto">Você exporta os dados no app Saúde e escolhe o arquivo aqui. Ele é lido no seu celular e não é enviado para o servidor.</p>
+  <button id="botao-ir-apple" class="botao botao-secundario" type="button">Usar o app Saúde do iPhone</button>
+
+  <a class="link-exemplo" href="?exemplo=1">Ver um exemplo antes</a>
+
+  <p class="rodape">Projeto independente, sem ligação com a Xiaomi nem com a Apple. <a href="privacidade.html">Privacidade</a> e <a href="termos.html">Termos de uso</a>.</p>
+</main>
+
+<main id="tela-apple" class="tela apple" hidden>
+  <button id="apple-voltar" class="botao-texto apple-voltar" type="button">Voltar</button>
+  <h1 class="espera-titulo">Com o app Saúde do iPhone</h1>
+  <p class="espera-texto">Antes, exporte os seus dados no iPhone. O app leva alguns minutos para preparar o arquivo.</p>
+
+  <ol class="passos-lista">
+    <li>No app Saúde, toque na sua foto, no canto de cima.</li>
+    <li>Desça até o fim e toque em “Exportar Todos os Dados de Saúde”.</li>
+    <li>Quando o arquivo ficar pronto, escolha “Salvar em Arquivos”.</li>
+    <li>Volte aqui e escolha o arquivo salvo (exportar.zip).</li>
+  </ol>
+
+  <label class="consentimento">
+    <input type="checkbox" id="apple-aceite">
+    <span>Autorizo o uso dos meus dados de saúde de 2026 do app Saúde só para montar esta retrospectiva. O arquivo é lido aqui no aparelho; só os totais de cada dia vão para o servidor, que monta as telas e não guarda nada. <a href="privacidade.html">Como os dados são usados</a>. Li e aceito os <a href="termos.html">Termos de uso</a>.</span>
+  </label>
+
+  <p id="apple-erro" class="aviso" role="alert" hidden></p>
+
+  <div id="turnstile-apple" class="turnstile"></div>
+  <p id="turnstile-apple-status" class="robo-status" aria-live="polite" hidden></p>
+
+  <button id="apple-escolher" class="botao botao-principal" type="button">Escolher o arquivo</button>
+  <input id="apple-arquivo" type="file" accept=".zip,.xml,application/zip,text/xml" hidden>
+
+  <p class="rodape">Projeto independente, sem ligação com a Apple. <a href="privacidade.html">Privacidade</a> e <a href="termos.html">Termos de uso</a>.</p>
+</main>
+
+<main id="tela-login" class="tela espera" hidden>
+  <h1 class="espera-titulo">Entre na sua conta Xiaomi</h1>
+  <p class="espera-texto">A página de login abre numa nova aba. Depois de entrar, volte para esta aba. Ela continua sozinha.</p>
+  <a id="link-login" class="botao botao-principal" href="#" target="_blank" rel="noopener noreferrer">Abrir o login da Xiaomi</a>
+  <p class="espera-aviso">Só aprove um login da Xiaomi que você mesmo começou neste site. Se alguém te mandou um link de login, não aprove.</p>
+  <p class="espera-status" aria-live="polite">Esperando você entrar…</p>
+  <button id="botao-cancelar" class="botao-texto" type="button">Cancelar</button>
+</main>
+
+<main id="tela-coleta" class="tela coleta" hidden>
+  <div class="coleta-pista" id="coleta-pista" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Montando a retrospectiva"></div>
+  <div class="coleta-numero" aria-hidden="true"><span id="coleta-pct">0</span>%</div>
+  <p id="coleta-frase" class="coleta-frase" aria-live="polite">Entrou. Agora é com a gente.</p>
+</main>
+
+<main id="tela-erro" class="tela erro" hidden>
+  <h1 class="erro-titulo" id="erro-titulo">Não deu certo</h1>
+  <p class="erro-texto" id="erro-texto"></p>
+  <button id="botao-recomecar" class="botao botao-principal" type="button">Começar de novo</button>
+</main>
+
+<main id="tela-stories" class="stories" hidden>
+  <div class="stories-barras" id="stories-barras" aria-hidden="true"></div>
+  <section id="slide" class="slide" aria-live="polite"></section>
+  <div class="stories-acoes" id="stories-acoes">
+    <button id="botao-baixar" class="botao-baixar" type="button" aria-label="Baixar a imagem desta tela">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>
+    </button>
+    <button id="botao-compartilhar" class="botao-compartilhar" type="button">Compartilhar</button>
+  </div>
+  <p class="stories-dica" id="stories-dica">Toque à direita para avançar. Segure para pausar.</p>
+  <div id="escolha" class="escolha" hidden>
+    <div class="escolha-painel" role="dialog" aria-modal="true" aria-labelledby="escolha-titulo">
+      <div class="escolha-cabeca">
+        <h2 id="escolha-titulo" class="escolha-titulo">Escolha a imagem</h2>
+        <button id="escolha-fechar" class="escolha-fechar" type="button" aria-label="Fechar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div id="escolha-opcoes" class="escolha-opcoes" role="radiogroup" aria-labelledby="escolha-titulo"></div>
+      <div class="escolha-acoes">
+        <button id="escolha-baixar" class="botao-baixar" type="button" aria-label="Baixar a imagem escolhida">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>
+        </button>
+        <button id="escolha-compartilhar" class="botao-compartilhar" type="button">Compartilhar</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="exemplo.js"></script>
+<script src="graficos.js"></script>
+<script src="figuras.js"></script>
+<script src="cartao.js"></script>
+<script src="apple.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

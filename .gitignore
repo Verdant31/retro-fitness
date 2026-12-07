@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+exportar.zip
+export.zip
+apple_health_export/
+
+registro/
+
+ROADMAP.md
